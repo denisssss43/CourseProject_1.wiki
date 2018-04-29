@@ -1,1 +1,1 @@
-[VK](https://vk.com/disqa)|Красноярск 2018г
+[VK](https://vk.com/disqa)|[instagram](https://www.instagram.com/denisyuq/)|Красноярск 2018г
