@@ -1,1 +1,1 @@
-[Vk](https://vk.com/disqa) [Instagram](https://www.instagram.com/denisyuq/) Красноярск 2018г
+[Vk](https://vk.com/disqa) [Instagram](https://www.instagram.com/denisyuq/) Красноярск 2k18
