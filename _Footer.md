@@ -1,1 +1,1 @@
-Красноярск 2018г | [VK](https://vk.com/disqa)
+[VK](https://vk.com/disqa)|Красноярск 2018г
