@@ -20,6 +20,6 @@
 4. Пользовательский интерфейс.
 5. Функциональная модель решения задачи.
 
-[Вывод](https://github.com/denisssss43/CourseProject_1/wiki "Вывод")
+[Заключение](https://github.com/denisssss43/CourseProject_1/wiki "Вывод")
 
 [Список литературы](https://github.com/denisssss43/CourseProject_1/wiki "Список литературы")
